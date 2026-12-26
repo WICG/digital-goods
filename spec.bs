@@ -98,7 +98,8 @@ Note: This section is non-normative.
     const item = details[0];
     new PaymentRequest(
       [{supportedMethods: 'https://example.com/billing',
-        data: {itemId: item.itemId}}]);
+        data: {itemId: item.itemId}}],
+      {total: {label: item.title, amount: item.price}});
   </xmp>
 
   The purchase flow itself uses the [[payment-request|Payment Request API]]. We
