@@ -223,7 +223,7 @@ is usually a [=url-based payment method identifier=].
   1. If |document| is not [=allowed to use=] the "[=payment=]" permission return [=a promise rejected with=] a {{"NotAllowedError"}} {{DOMException}}.
   1. If |serviceProvider| is undefined or null or the empty string return [=a promise rejected with=] a {{TypeError}}.
   1. Let |result| be the result of performing the [=can make digital goods service algorithm=] given |serviceProvider| and |document|.
-  1. If |result| is false return [=a promise rejected with=] an {{OperationError}}.
+  1. If |result| is false return [=a promise rejected with=] an {{"OperationError"}} {{DOMException}}.
   1. Return [=a promise resolved with=] a new {{DigitalGoodsService}}.
 </div>
 
@@ -291,7 +291,7 @@ is usually a [=url-based payment method identifier=].
   Note: This allows for different digital goods service providers to be
     supported by provider-specific behavior in the user agent.
 
-  1. If |result| is an error, then return [=a promise rejected with=] an {{OperationError}}.
+  1. If |result| is an error, then return [=a promise rejected with=] an {{"OperationError"}} {{DOMException}}.
   1. For each |itemDetails| in |result|:
     1. |itemDetails|.itemId SHOULD NOT be the empty string.
     1. |itemIds| SHOULD [=list/contain=] |itemDetails|.itemId.
@@ -318,7 +318,7 @@ is usually a [=url-based payment method identifier=].
 
   Note: This allows for different digital goods service providers to be supported by provider-specific behavior in the user agent.
 
-  1. If |result| is an error, then return [=a promise rejected with=] an {{OperationError}}.
+  1. If |result| is an error, then return [=a promise rejected with=] an {{"OperationError"}} {{DOMException}}.
   1. For each |itemDetails| in |result|:
     1. |itemDetails|.itemId SHOULD NOT be the empty string.
     1. |itemDetails|.purchaseToken SHOULD NOT be the empty string.
@@ -332,7 +332,7 @@ is usually a [=url-based payment method identifier=].
   called, run the following steps:
 
   1. Let |result| be the result of requesting information about the latest purchases for each item type ever purchased by the user.
-  1. If |result| is an error, then return [=a promise rejected with=] an {{OperationError}}.
+  1. If |result| is an error, then return [=a promise rejected with=] an {{"OperationError"}} {{DOMException}}.
   1. For each |itemDetails| in |result|:
     1. |itemDetails|.itemId SHOULD NOT be the empty string.
     1. |itemDetails|.purchaseToken SHOULD NOT be the empty string.
@@ -353,7 +353,7 @@ to no longer be entitled to the purchase after it is consumed.
 
   Note: This allows for different digital goods service providers to be supported by provider-specific behavior in the user agent.
 
-  1. If |result| is an error, then return [=a promise rejected with=] an {{OperationError}}.
+  1. If |result| is an error, then return [=a promise rejected with=] an {{"OperationError"}} {{DOMException}}.
   1. Return [=a promise resolved with=] {{undefined}}.
 </div>
 
