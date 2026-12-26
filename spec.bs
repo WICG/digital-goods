@@ -217,9 +217,9 @@ is usually a [=url-based payment method identifier=].
   <dfn method for="Window">getDigitalGoodsService(|serviceProvider|)</dfn>
   method is called, run the following steps:
 
-  1. Let |document| be the [=current settings object=]'s [=relevant global object=]'s <a>associated <code>Document</code></a>.
+  1. Let |document| be [=this=]'s [=Window/associated Document=].
   1. If |document| is not [=Document/fully active=], then return [=a promise rejected with=] an {{"InvalidStateError"}} {{DOMException}}.
-  1. If |document|'s [=origin=] is not [=same origin=] with the [=environment/top-level origin=] return [=a promise rejected with=] a {{"NotAllowedError"}} {{DOMException}}.
+  1. If |document|'s [=origin=] is not [=same origin=] with [=this=]'s [=relevant settings object=]'s [=environment/top-level origin=], then return [=a promise rejected with=] a {{"NotAllowedError"}} {{DOMException}}.
   1. If |document| is not [=allowed to use=] the "[=payment=]" permission return [=a promise rejected with=] a {{"NotAllowedError"}} {{DOMException}}.
   1. If |serviceProvider| is undefined or null or the empty string return [=a promise rejected with=] a {{TypeError}}.
   1. Let |result| be the result of performing the [=can make digital goods service algorithm=] given |serviceProvider| and |document|.
