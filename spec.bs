@@ -58,7 +58,7 @@ Note: This section is non-normative.
   <xmp highlight="javascript">
     const details = await digitalGoodsService
         .getDetails(['shiny_sword', 'gem', 'monthly_subscription']);
-    for (item of details) {
+    for (const item of details) {
       const priceStr = new Intl.NumberFormat(
           locale,
           {style: 'currency', currency: item.price.currency}
@@ -113,8 +113,8 @@ Note: This section is non-normative.
 
 <div class="example" id="Checking existing purchases">
   <xmp highlight="javascript">
-    purchases = await digitalGoodsService.listPurchases();
-    for (p of purchases) {
+    const purchases = await digitalGoodsService.listPurchases();
+    for (const p of purchases) {
       VerifyOnBackendAndGrantEntitlement(p.itemId, p.purchaseToken);
     }
   </xmp>
@@ -134,7 +134,7 @@ Note: This section is non-normative.
 <div class="example" id="Checking purchases">
   <xmp highlight="javascript">
     const purchaseHistory = await digitalGoodsService.listPurchaseHistory();
-    for (p of purchaseHistory) {
+    for (const p of purchaseHistory) {
       DisplayPreviousPurchase(p.itemId);
     }
   </xmp>
