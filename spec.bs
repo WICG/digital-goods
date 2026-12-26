@@ -439,7 +439,7 @@ Note: A [=document's=] [=Document/permissions policy=] determines
 whether any content in that document is allowed to get
 {{DigitalGoodsService}} instances. If disabled in any document, no content
 in the document will be [=allowed to use=] the {{Window/getDigitalGoodsService()}}
-method (trying to call the method will throw).
+method (trying to call the method will return a promise rejected with a {{"NotAllowedError"}} {{DOMException}}).
 
 # Additional Definitions # {#additional-definitions}
 <!-- TODO Not sure how to reference this correctly. Needs to be exported from the other spec? -->
