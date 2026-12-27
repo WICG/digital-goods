@@ -297,10 +297,10 @@ is usually a [=url-based payment method identifier=].
     1. |itemIds| SHOULD [=list/contain=] |itemDetails|.itemId.
     1. |itemDetails|.title SHOULD NOT be the empty string.
     1. |itemDetails|.price MUST be a [=canonical PaymentCurrencyAmount=].
-    1. If present, |itemDetails|.subscriptionPeriod MUST be be a [=iso-8601=] duration.
-    1. If present, |itemDetails|.freeTrialPeriod MUST be be a [=iso-8601=] duration.
+    1. If present, |itemDetails|.subscriptionPeriod MUST be a [=iso-8601=] duration.
+    1. If present, |itemDetails|.freeTrialPeriod MUST be a [=iso-8601=] duration.
     1. If present, |itemDetails|.introductoryPrice MUST be a [=canonical PaymentCurrencyAmount=].
-    1. If present, |itemDetails|.introductoryPricePeriod MUST be be a [=iso-8601=] duration.
+    1. If present, |itemDetails|.introductoryPricePeriod MUST be a [=iso-8601=] duration.
   1. Return [=a promise resolved with=] |result|.
 
   Note: There is no requirement that the ordering of items in |result| matches
